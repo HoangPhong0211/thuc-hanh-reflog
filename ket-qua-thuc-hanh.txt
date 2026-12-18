@@ -1,0 +1,27 @@
+﻿=== Nhat ky git reflog ===
+c171591 HEAD@{0}: reset: moving to HEAD@{1}
+adb94d7 HEAD@{1}: commit (amend): Commit phien ban 3 da bi sua thong diep
+c171591 HEAD@{2}: checkout: moving from feature-login to main
+78b2c50 HEAD@{3}: checkout: moving from main to feature-login
+c171591 HEAD@{4}: checkout: moving from feature-login to main
+78b2c50 HEAD@{5}: commit: Phat trien module login
+c171591 HEAD@{6}: checkout: moving from main to feature-login
+c171591 HEAD@{7}: reset: moving to HEAD@{1}
+61d09b0 HEAD@{8}: reset: moving to HEAD~2
+c171591 HEAD@{9}: commit: Commit phien ban 3
+a1bec2a HEAD@{10}: commit: Commit phien ban 2
+61d09b0 HEAD@{11}: commit (initial): Commit phien ban 1
+
+=== Lich su commit ===
+* 78b2c50 (feature-login) Phat trien module login
+* c171591 (HEAD -> main) Commit phien ban 3
+* a1bec2a Commit phien ban 2
+* 61d09b0 Commit phien ban 1
+
+=== Bai tap 2: Co che ton tai cua reflog ===
+1. Thoi gian luu tru (gc.reflogExpire):
+   - Mac dinh 90 ngay doi voi commit con ket noi.
+   - Mac dinh 30 ngay doi voi commit mo coi (unreachable commits).
+   - Sau thoi gian nay, git gc se don dep vinh vien.
+2. Tai sao khong the cuu du lieu tren may khac?
+   - git reflog chi luu cuc bo tren may ca nhan, khong duoc day len GitHub khi git push.
